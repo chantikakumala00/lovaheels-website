@@ -1,0 +1,36 @@
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+
+nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 40px;
+  text-decoration: none;
+  color: black;
+}
+
+
+nav a {
+  margin-right: 25px;
+  text-decoration: none; 
+  color: black;          
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+nav a:hover {
+  color: #c0392b; 
+}
+
+
+nav a:visited {
+  color: black;
+}

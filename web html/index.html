@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport content="width=device-width, initial-scale=1.0>
+  <title>High Heels</title>
+  </head>
+</body>
+  </html> 
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Iconify -->
+  <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+  <style>
+
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    nav { background: #fff; padding: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    nav ul { list-style: none; display: flex; gap: 20px; margin:0; padding:0; }
+    nav ul li a { text-decoration: none; color:#333; font-weight: bold; }
+    nav ul li a:hover { color: #e91e63; }
+
+    
+    /* Custom Styling */
+    .hero-section {
+      position: relative;
+    }
+    .hero-text {
+      position: absolute;
+      top: 50%;
+      right: 5%;
+      transform: translateY(-50%);
+      color: white;
+      text-align: right;
+    }
+    .btn-shop {
+      background-color: black;
+      color: white;
+      border-radius: 0;
+      padding: 10px 25px;
+    }
+    .btn-shop:hover {
+      background-color: #444;
+      color: white;
+    }
+    .product-card img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+    .trending-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .big-banner img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+    .big-banner .btn-shop {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-light px-4">
+    <a class="navbar-brand fw-bold" href="#">LOVAHEELS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="highheels.html">High Heels</a></li>
+        <li class="nav-item"><a href="detail.html">Detail Produk</a></li>
+      </ul>
+      <form class="d-flex me-3">
+        <input class="form-control form-control-sm me-2" type="search" placeholder="Search">
+      </form>
+      <span class="iconify fs-4 me-3" data-icon="bi:heart"></span>
+      <span class="iconify fs-4 me-3" data-icon="bi:person"></span>
+    </div>
+  </nav>
+
+<!-- Hero Section-->
+  <section class="hero-section">
+    <img src="foto/sepatu.webp" class="img-fluid w-100" alt="Hero">
+    <div class="hero-text">
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card product-card border-0">
+          <img src="foto/SEPATU7.jpg" alt="">
+          <div class="card-body text-center">
+            <h5 class="card-title">PUMPS BLADE HEEL POINTED</h5>
+            <a href="#" class="btn btn-shop">Shop Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card product-card border-0">
+          <img src="foto/SEPATU8.jpg" alt="">
+          <div class="card-body text-center">
+            <h5 class="card-title">SLINGBACK PUMPS SCULPTURAL</h5>
+            <a href="#" class="btn btn-shop">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRENDING STYLES -->
+  <section class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4 class="fw-bold">Trending Styles</h4>
+      <a href="highheels.html" class="text-decoration-none">→ Shop All Trending Styles</a>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-3 text-center">
+        <img src="foto/SEPATU10.webp" class="trending-img" alt="">
+        <p class="mt-2">MONNA GITEL IN BLACK</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="foto/SEPATU9.webp" class="trending-img" alt="">
+        <p class="mt-2">AGNES CLARA IN WHITE</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="foto/SEPATU12.webp" class="trending-img" alt="">
+        <p class="mt-2">POPPY CLARINE BLACK</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="foto/SEPATU11.webp" class="trending-img" alt="">
+        <p class="mt-2">MACHA CLARA IN BLACK</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIG BANNER -->
+  <section class="container-fluid my-5">
+    <div class="row big-banner position-relative">
+      <div class="col-md-6 p-0">
+        <img src="foto/SEPATU5.jpg" alt="">
+      </div>
+      <div class="col-md-6 p-0">
+        <img src="foto/SEPATU6.jpg" alt="">
+      </div>
+  </section>
+
+<!-- FOOTER LENGKAP -->
+  <footer class="bg-light pt-5">
+    <div class="container">
+      <div class="row text-start">
+        <!-- BELANJA BERSAMA KAMI -->
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">BELANJA BERSAMA KAMI</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">Akun Saya</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Pengiriman</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Pengembalian & Penukaran Produk</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Promosi</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Pembayaran</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Panduan Ukuran</a></li>
+          </ul>
+        </div>
+        <!-- CUSTOMER CARE -->
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">CUSTOMER CARE</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">Status Pesanan</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Hubungi Kami</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">FAQ</a></li>
+          </ul>
+        </div>
+        <!-- TENTANG KAMI -->
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">TENTANG KAMI</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-dark text-decoration-none">Brand Story</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Lokasi Toko</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Keberlanjutan</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Kesempatan Franchise</a></li>
+            <li><a href="#" class="text-dark text-decoration-none">Afiliasi</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- IKUTI KAMI -->
+      <div class="text-center mb-3">
+        <span class="iconify fs-4 mx-2" data-icon="mdi:facebook"></span>
+        <span class="iconify fs-4 mx-2" data-icon="mdi:instagram"></span>
+        <span class="iconify fs-4 mx-2" data-icon="mdi:pinterest"></span>
+        <span class="iconify fs-4 mx-2" data-icon="mdi:twitter"></span>
+        <span class="iconify fs-4 mx-2" data-icon="mdi:tiktok"></span>
+      </div>
+
+      <!-- INFORMASI KONTAK -->
+      <div class="text-center small text-muted">
+        <p>Layanan Pengaduan Konsumen LOVA<br>
+        E-mail: customer_care@ptkcg.co.id<br>
+        No. Tlp: (62) 811 9133 807<br>
+        Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga Kementerian Perdagangan RI<br>
+        Whatsapp: +62 853 1111 1010</p>
+        <p class="mb-1">LOVAHEELS.COM, all rights reserved</p>
+        <a href="#" class="text-muted mx-2">Ketentuan Penggunaan</a>
+        <a href="#" class="text-muted mx-2">Kebijakan Privasi</a>
+        <a href="#" class="text-muted mx-2">Kebijakan Cookie</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
